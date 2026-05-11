@@ -163,6 +163,11 @@
   "recolor-custom-blocks",
   "totally-normal-modes",
 
+  "recolor-variables",
+  "sa-tutorial-hello",
+  "sa-tutorial-return",
+  "test-event-detect",
+
   "// NEW ADDONS ABOVE THIS ↑↑",
   "// Note: these themes need this exact order to work properly,",
   "// because the first in the list gets their CSS injected first,",

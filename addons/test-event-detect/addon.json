@@ -1,0 +1,18 @@
+{
+    "name": "Return blocks in my blocks",
+    "description": "This feature allows you to use the “Return” block in your own block and access the return value of a direct call to your own block. To use this feature, place a block in your own block that sets a variable starting with # to the value you want to return, and then place a block that uses that variable immediately after the calling block.",
+    "tags": ["editor", "codeEditor"],
+    "versionAdded": "1.45.2",
+    "userscripts": [
+        {
+            "url": "userscript.js",
+            "matches": ["projects"]
+        }
+    ],
+    "userstyles": [
+        {
+            "url": "userstyle.css",
+            "matches": ["projects"]
+        }
+    ]
+}
