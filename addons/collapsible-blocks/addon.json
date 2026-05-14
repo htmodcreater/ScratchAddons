@@ -1,0 +1,14 @@
+{
+    "name": "Collapsible blocks",
+    "description": "",
+    "tags": ["editor", "codeEditor"],
+    "versionAdded": "1.45.2",
+    "userscripts": [
+        {
+            "url": "userscript.js",
+            "matches": ["projects"]
+        }
+    ],
+    "dynamicDisable": true,
+    "dynamicEnable": true
+}
